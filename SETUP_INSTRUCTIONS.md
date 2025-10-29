@@ -322,9 +322,5 @@ Once installed:
 4. ✅ Explore the source code in `src/`
 5. ✅ Try processing your own medical transcripts
 
----
-
-**Need help?** Check the README.md or open an issue!
-
 
 
