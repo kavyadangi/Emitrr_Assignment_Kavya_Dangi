@@ -238,11 +238,4 @@ Or for hands-on learning:
 jupyter notebook notebooks/medical_nlp_demo.ipynb
 ```
 
----
-
-**Happy coding! 🩺💻**
-
-Made with ❤️ for Healthcare AI
-
-
 
