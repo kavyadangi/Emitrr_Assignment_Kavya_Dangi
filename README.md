@@ -438,21 +438,9 @@ I'm a bit worried about my back pain, but I hope it gets better soon.
 - [ ] Multi-speaker diarization
 - [ ] Clinical decision support
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is provided for educational and demonstration purposes.
-
 ## 👥 Author
 
-Medical AI Team
-
-## 📞 Support
-
-For questions or issues, please open an issue in the repository.
+Kavya Dangi
 
 ---
 
@@ -466,10 +454,6 @@ This project was developed as a technical exercise to demonstrate:
 - Information extraction from unstructured text
 - Clinical documentation automation
 - Software engineering best practices
-
----
-
-**Made with ❤️ for advancing healthcare AI**
 
 
 
