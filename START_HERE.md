@@ -236,4 +236,10 @@ Or for hands-on learning:
 
 ```bash
 jupyter notebook notebooks/medical_nlp_demo.ipynb
+<<<<<<< HEAD
 ```
+=======
+```
+
+
+>>>>>>> e8e2967ecd4e40b87de98c66bdfec6cdbcb1937e

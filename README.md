@@ -441,6 +441,11 @@ I'm a bit worried about my back pain, but I hope it gets better soon.
 ## 👥 Author
 
 Kavya Dangi
+<<<<<<< HEAD
+=======
+
+---
+>>>>>>> e8e2967ecd4e40b87de98c66bdfec6cdbcb1937e
 
 **Note**: This system is for demonstration purposes only and should not be used for actual medical decision-making without proper validation and regulatory approval.
 
